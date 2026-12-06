@@ -2,7 +2,7 @@
 Candidate Name: Arpit Makkar
 Institution & Roll Identifier: VIT-AP University | 23BCE7565
 GitHub Repository Link: https://github.com/ArpitMakkar12/yubi-challenge-mm
-Target Commit Hash: [COMMIT_SHA]
+Target Commit Hash: 97c1d832c521cb8fff9165f5393ac7078aa26a12
 
 ## 1. Problem Definition
 Quote two-sided liquidity profitably while informed snipers, momentum sweepers, and flash crashes exploit stale quotes under latency, enforcing hard inventory bounds, exact accounting conservation, and corrupt-feed resilience.
